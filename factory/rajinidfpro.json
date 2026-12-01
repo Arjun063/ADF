@@ -1,0 +1,16 @@
+{
+	"name": "rajinidfpro",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "fd3b2fae-4728-4d07-ab4c-a91f46223aa7",
+		"tenantId": "b282a790-7041-4f02-a206-7d903a87eb82"
+	}
+}
